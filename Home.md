@@ -1,0 +1,1 @@
+http://www.rubydoc.info/github/rakuten-ws/rws-ruby-sdk/RakutenWebService/Recipe/Category
